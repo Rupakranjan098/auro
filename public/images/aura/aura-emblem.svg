@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%" fill="none">
+    <defs>
+        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#faecc1"/>
+            <stop offset="35%" stop-color="#dfba5c"/>
+            <stop offset="70%" stop-color="#b88d22"/>
+            <stop offset="100%" stop-color="#8a6512"/>
+        </linearGradient>
+        <linearGradient id="goldRing" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#c59b27"/>
+            <stop offset="50%" stop-color="#fdf1cd"/>
+            <stop offset="100%" stop-color="#aa7e18"/>
+        </linearGradient>
+        <radialGradient id="emeraldBg" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#0c3b31"/>
+            <stop offset="70%" stop-color="#06221c"/>
+            <stop offset="100%" stop-color="#03130f"/>
+        </radialGradient>
+        <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="1.5" result="blur"/>
+            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+        </filter>
+    </defs>
+    
+    <!-- Outer Octagon / Rounded Diamond Medallion -->
+    <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#emeraldBg)" stroke="url(#goldRing)" stroke-width="2.5" />
+    <rect x="12" y="12" width="96" height="96" rx="22" fill="none" stroke="url(#goldGrad)" stroke-width="0.75" stroke-opacity="0.6" stroke-dasharray="3 3"/>
+    
+    <!-- Royal Crown at Top -->
+    <g transform="translate(60, 36) scale(0.9)" filter="url(#goldGlow)">
+        <path d="M-18,-6 L-12,4 L0,-8 L12,4 L18,-6 L14,8 L-14,8 Z" fill="url(#goldGrad)"/>
+        <circle cx="-18" cy="-8" r="1.8" fill="#fdf1cd"/>
+        <circle cx="0" cy="-10.5" r="2.2" fill="#fdf1cd"/>
+        <circle cx="18" cy="-8" r="1.8" fill="#fdf1cd"/>
+        <circle cx="-6" cy="2" r="1" fill="#03130f"/>
+        <circle cx="6" cy="2" r="1" fill="#03130f"/>
+        <rect x="-14" y="9" width="28" height="2" rx="1" fill="url(#goldRing)"/>
+    </g>
+
+    <!-- Stylized Monogram 'A' -->
+    <g transform="translate(60, 72)" filter="url(#goldGlow)">
+        <!-- Elegant serif 'A' -->
+        <path d="M-14,16 L-7,-14 L7,-14 L14,16 L8.5,16 L6.5,7 L-6.5,7 L-8.5,16 Z M-4.8,1.5 L4.8,1.5 L0,-11 Z" fill="url(#goldGrad)"/>
+        <!-- Fine crossbar accent -->
+        <circle cx="0" cy="1.5" r="1.2" fill="#fdf1cd"/>
+        <!-- Base serif touches -->
+        <rect x="-16" y="14.5" width="5" height="1.8" rx="0.5" fill="url(#goldGrad)"/>
+        <rect x="11" y="14.5" width="5" height="1.8" rx="0.5" fill="url(#goldGrad)"/>
+    </g>
+
+    <!-- Laurel Wreath Flourishes -->
+    <path d="M24,70 C22,60 25,48 32,42 C30,47 31,56 35,62" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M96,70 C98,60 95,48 88,42 C90,47 89,56 85,62" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Bottom Sparkle / Star -->
+    <polygon points="60,94 61.5,98 65.5,99.5 61.5,101 60,105 58.5,101 54.5,99.5 58.5,98" fill="url(#goldRing)"/>
+</svg>
+

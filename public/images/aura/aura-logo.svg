@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="100%" height="100%" fill="none">
+    <defs>
+        <linearGradient id="logoGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#faecc1"/>
+            <stop offset="30%" stop-color="#dfba5c"/>
+            <stop offset="70%" stop-color="#b88d22"/>
+            <stop offset="100%" stop-color="#8a6512"/>
+        </linearGradient>
+        <linearGradient id="goldRing2" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#c59b27"/>
+            <stop offset="50%" stop-color="#fdf1cd"/>
+            <stop offset="100%" stop-color="#aa7e18"/>
+        </linearGradient>
+        <radialGradient id="emBg" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#0c3b31"/>
+            <stop offset="70%" stop-color="#06221c"/>
+            <stop offset="100%" stop-color="#03130f"/>
+        </radialGradient>
+    </defs>
+
+    <!-- Left Emblem (size ~56x56) -->
+    <g transform="translate(8, 12)">
+        <rect x="0" y="0" width="56" height="56" rx="14" fill="url(#emBg)" stroke="url(#goldRing2)" stroke-width="1.5" />
+        <rect x="3.5" y="3.5" width="49" height="49" rx="11" fill="none" stroke="url(#logoGold)" stroke-width="0.5" stroke-opacity="0.5" stroke-dasharray="2 2"/>
+        
+        <!-- Crown -->
+        <g transform="translate(28, 16) scale(0.48)">
+            <path d="M-18,-6 L-12,4 L0,-8 L12,4 L18,-6 L14,8 L-14,8 Z" fill="url(#logoGold)"/>
+            <circle cx="-18" cy="-8" r="2" fill="#fdf1cd"/>
+            <circle cx="0" cy="-10.5" r="2.5" fill="#fdf1cd"/>
+            <circle cx="18" cy="-8" r="2" fill="#fdf1cd"/>
+            <rect x="-14" y="9" width="28" height="2" rx="1" fill="url(#goldRing2)"/>
+        </g>
+        
+        <!-- 'A' Monogram -->
+        <g transform="translate(28, 38) scale(0.65)">
+            <path d="M-12,14 L-6,-12 L6,-12 L12,14 L7.5,14 L5.5,6 L-5.5,6 L-7.5,14 Z M-4,1 L4,1 L0,-9 Z" fill="url(#logoGold)"/>
+        </g>
+    </g>
+
+    <!-- Typography: AURA -->
+    <text x="78" y="44" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="700" letter-spacing="4" fill="url(#logoGold)">AURA</text>
+
+    <!-- Subtitle: RESTAURANT & LOUNGE -->
+    <text x="80" y="58" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="7.5" font-weight="600" letter-spacing="4" fill="#d4af37" fill-opacity="0.8">RESTAURANT &amp; LOUNGE</text>
+
+    <!-- Star flourish -->
+    <circle cx="242" cy="55.5" r="1.5" fill="#dfba5c"/>
+    <line x1="248" y1="55.5" x2="275" y2="55.5" stroke="url(#logoGold)" stroke-width="0.75" stroke-opacity="0.6"/>
+</svg>
+
