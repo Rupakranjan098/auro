@@ -4,7 +4,7 @@
 @section('page-title', 'Point of Sale (POS)')
 @section('page-subtitle', 'Fast counter billing, table-side ordering, and instant receipt printing.')
 
-@section('content')
+@section('admin-content')
 <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
 
     <!-- Left / Center: Menu & Category Browser (7 cols on XL) -->
@@ -210,7 +210,7 @@
 </div>
 @endsection
 
-@push('scripts')
+@section('admin-scripts')
 <script>
     let posCart = [];
     let posOrderType = 'dine-in';
@@ -388,4 +388,4 @@
         }
     }
 </script>
-@endpush
+@endsection

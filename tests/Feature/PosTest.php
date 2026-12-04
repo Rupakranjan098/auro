@@ -49,7 +49,9 @@ class PosTest extends TestCase
         $this->actingAs($admin)
             ->get('/admin/pos')
             ->assertStatus(200)
-            ->assertSee('POS Terminal');
+            ->assertSee('POS Terminal')
+            ->assertSee('Current Bill')
+            ->assertSee('Paneer Tikka POS');
     }
 
     public function test_admin_can_create_dine_in_pos_order_and_view_receipt(): void
